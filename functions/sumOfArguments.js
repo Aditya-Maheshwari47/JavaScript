@@ -1,0 +1,12 @@
+
+function sum(...items){
+    return items.reduce((a,b)=> a+b);
+}
+
+console.log(sum(1,2,3,4));
+
+function sumForArray(...items){
+    if(items.length == 1 && Array.isArray(items[0]))  //checking is that single argument a list of numbers?
+        items = [...items[0]];
+    return items.reduce((a,b)=> a+b);
+}
